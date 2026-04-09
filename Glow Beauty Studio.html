@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Beauty Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h2>Glow Beauty Studio</h2>
+      <ul>
+        <li><a href="#about">À Propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+     <!-- Hero Section -->
+<section class="hero">
+  <h1>Révélez votre beauté naturelle</h1>
+  <p>Des soins professionnels pour sublimer vos cheveux.</p>
+  <button id="reserveBtn">Réserver Maintenant</button>
+</section>
+<div style="height: 0vh; background: url('salon.jpg') center/cover no-repeat;">
+   
+</div>
+
+   
+  </header>
+
+  <section id="about" class="section">
+    <h2>À Propos</h2>
+    <p>Glow Beauty Studio est un salon moderne offrant des services capillaires de haute qualité.
+        Des soins professionnels pour sublimer vos cheveux.
+    Notre équipe de coiffeurs passionnés sublime vos cheveux dans une ambiance chaleureuse et moderne. 
+    Expert en colorations, balayages et coupes tendances, nous vous offrons un diagnostic personnalisé pour un résultat sur-mesure. 
+    Détendez-vous, on s'occupe de tout.
+    </p>
+  </section>
+
+  <!-- Services Accordion -->
+  <section id="services" class="section">
+    <h2>Nos Services</h2>
+    <div class="accordion">
+      <button class="accordion-btn">Coupe</button>
+      <div class="accordion-content">
+        <p>Nous offrons des coupes modernes adaptées à tous les styles.</p>
+      </div>
+
+      <button class="accordion-btn">Brushing</button>
+      <div class="accordion-content">
+        <p>Brushing professionnel pour cheveux lisses et brillants.</p>
+      </div>
+
+      <button class="accordion-btn">Coloration</button>
+      <div class="accordion-content">
+        <p>Coloration avec produits de qualité, sans abîmer les cheveux.</p>
+      </div>
+
+      <button class="accordion-btn">Soins Capillaires</button>
+      <div class="accordion-content">
+        <p>Masques et soins pour renforcer et nourrir vos cheveux.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Accordion -->
+  <section id="gallery" class="section">
+    <h2>Galerie</h2>
+    <div class="accordion">
+      <button class="accordion-btn">Photo 1</button>
+      <div class="accordion-content">
+        <img src="images/wimage1.jpg.jpeg" alt="Coiffure 1">
+      </div>
+
+      <button class="accordion-btn">Photo 2</button>
+      <div class="accordion-content">
+        <img src="images/wimage2.jpg.jpeg" alt="Coiffure 2">
+      </div>
+
+      <button class="accordion-btn">Photo 3</button>
+      <div class="accordion-content">
+        <img src="images/wimage3.jpg.jpeg" alt="Coiffure 3">
+      </div>
+       <button class="accordion-btn">Photo 4</button>
+      <div class="accordion-content">
+        <img src="images/wimage4.jpg.jpeg" alt="Coiffure 4">
+      </div>
+
+       <button class="accordion-btn">Photo 5</button>
+      <div class="accordion-content">
+        <img src="images/wimage5.jpg.jpeg" alt="Coiffure 5">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Votre Nom" required>
+      <input type="email" placeholder="Votre Email" required>
+      <textarea placeholder="Votre Message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
